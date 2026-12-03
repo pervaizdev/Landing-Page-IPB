@@ -237,7 +237,7 @@ export default function BookingPage() {
                         Explore the {building?.name} brochure. Drag a page to discover more about the project.
                       </motion.p>
                     </div>
-                    <div className="mx-auto -ml-[4%] w-[108%] h-[700px] md:h-[650px] lg:h-[750px]">
+                    <div className="mx-auto -ml-[4%] w-[108%] h-[350px] md:h-[650px] lg:h-[750px]">
                       <BrochureBook
                         pages={BROCHURES[building?.id]?.pages ?? []}
                         building={building}

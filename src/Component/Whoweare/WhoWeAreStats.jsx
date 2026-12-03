@@ -28,7 +28,7 @@ const stats = [
     ),
   },
   {
-    value: "2",
+    value: "3",
     suffix: "+",
     label: "Major Projects Done",
     sub: "Our Impact",
