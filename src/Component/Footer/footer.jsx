@@ -33,7 +33,7 @@ const socials = [
   {
     icon: FaInstagram,
     label: "Instagram",
-    href: "https://www.instagram.com/IslamabadPrimeBuilders",
+    href: "https://www.instagram.com/islamabad.prime.builders",
     color: "#E4405F",
   },
   {
