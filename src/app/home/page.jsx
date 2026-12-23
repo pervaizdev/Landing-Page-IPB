@@ -184,12 +184,9 @@ export default function HomePage() {
               </motion.h2>
             </div>
 
-            <div className="container mx-auto bg-white grid grid-cols-1 lg:grid-cols-3 gap-10 lg:gap-16 pb-20 justify-items-center mt-12 px-4">
-              {projects.map((item, index) => (
-                <div key={item.id}
-                  className={index % 2 === 0 ? "lg:justify-self-end" : "lg:justify-self-start"}>
-                  <FeaturesProjects item={item} index={index} />
-                </div>
+            <div className="container mx-auto mt-20 grid grid-cols-1 justify-items-center gap-10 bg-white px-4 pb-20 lg:grid-cols-3 lg:justify-items-stretch lg:gap-8">
+              {projects.map((item) => (
+                <FeaturesProjects key={item.id} item={item} />
               ))}
             </div>
 
