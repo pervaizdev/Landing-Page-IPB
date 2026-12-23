@@ -41,10 +41,11 @@ export default function FeaturesProjects({ item }) {
         stiffness: 200,
         damping: 18,
       }}
+      className="w-full max-w-xs lg:max-w-none"
     >
       <Link href={`/projects/${item.id}`} className="block group">
         <div
-          className={`relative h-[450px] w-[320px] lg:w-[400px] overflow-hidden rounded-[30px] shadow-xl transition-all duration-500 ${
+          className={`relative h-[450px] w-full overflow-hidden rounded-[30px] shadow-xl transition-all duration-500 ${
             isHighlighted
               ? "border border-amber-500/30 shadow-[0_0_30px_rgba(245,158,11,0.2)]"
               : isDelivered
@@ -65,7 +66,7 @@ export default function FeaturesProjects({ item }) {
               src={item.image}
               alt={item.title || "Project"}
               fill
-              sizes="(max-width: 1023px) 320px, 400px"
+              sizes="(max-width: 1023px) 320px, 33vw"
               className="object-cover transition-transform duration-700 group-hover:scale-110"
             />
           </motion.div>
